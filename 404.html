@@ -6,24 +6,26 @@
   <title>Page not found — Somala Ajay</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Plus+Jakarta+Sans:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet"/>
   <style>
-    :root { --bg:#070708; --text:#e8e6e3; --muted:#8f8b84; --accent:#00d4aa; --fd:"Bricolage Grotesque",sans-serif; --fb:Figtree,sans-serif; }
+    :root { --bg:#05060c; --text:#e8f4ff; --muted:#8aa0b8; --cyan:#00f0ff; --magenta:#ff007f; --fd:Syne,sans-serif; --fb:"Plus Jakarta Sans",sans-serif; --fm:"JetBrains Mono",monospace; }
     *{box-sizing:border-box;margin:0;padding:0}
     body{min-height:100svh;display:grid;place-items:center;background:var(--bg);color:var(--text);font-family:var(--fb);padding:2rem;text-align:center;
-      background-image:radial-gradient(ellipse 50% 40% at 50% 30%,rgba(0,212,170,.08),transparent 60%)}
-    .code{font-family:var(--fd);font-size:clamp(4rem,18vw,9rem);font-weight:800;letter-spacing:-.06em;line-height:1;color:rgba(232,230,227,.08)}
+      background-image:radial-gradient(ellipse 50% 40% at 50% 35%,rgba(0,240,255,.1),transparent 60%),radial-gradient(ellipse 40% 35% at 70% 70%,rgba(255,0,127,.08),transparent 55%)}
+    .code{font-family:var(--fd);font-size:clamp(4rem,18vw,9rem);font-weight:800;letter-spacing:-.06em;line-height:1;background:linear-gradient(110deg,var(--cyan),var(--magenta));-webkit-background-clip:text;background-clip:text;color:transparent}
     h1{font-family:var(--fd);font-size:clamp(1.5rem,4vw,2.2rem);margin:.5rem 0 1rem;letter-spacing:-.03em}
-    p{color:var(--muted);max-width:32ch;margin:0 auto 2rem}
-    a{display:inline-flex;padding:.9rem 1.5rem;background:#f7f5f2;color:#070708;font-weight:600;font-size:.8rem;letter-spacing:.04em;border-radius:4px;text-decoration:none}
-    a:hover{background:#fff}
+    p{color:var(--muted);max-width:34ch;margin:0 auto 2rem}
+    .tag{font-family:var(--fm);font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:.75rem}
+    a{display:inline-flex;padding:.9rem 1.5rem;background:linear-gradient(120deg,var(--cyan),#00c2d4);color:#041018;font-family:var(--fm);font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;box-shadow:0 0 24px rgba(0,240,255,.35)}
+    a:hover{box-shadow:0 0 32px rgba(0,240,255,.5)}
   </style>
 </head>
 <body>
   <div>
+    <div class="tag">Signal Lost</div>
     <div class="code">404</div>
-    <h1>This route isn’t in the model.</h1>
-    <p>The page you’re looking for doesn’t exist — head back to the portfolio.</p>
+    <h1>This node isn’t in the nexus.</h1>
+    <p>The page you’re looking for doesn’t exist — reconnect to the portfolio.</p>
     <a href="/">Return home</a>
   </div>
 </body>
