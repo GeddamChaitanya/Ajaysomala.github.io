@@ -3,294 +3,267 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Somala Ajay — Python Developer & AI/ML Engineer</title>
-  <meta name="description" content="Somala Ajay — Python Developer & AI/ML Engineer. 20+ AI/ML projects. NLP, CV, Deep Learning, GenAI & RAG."/>
-  <meta name="keywords" content="Somala Ajay, Python Developer, AI ML Engineer, Data Scientist, Hyderabad, RAG, FastAPI, TensorFlow"/>
+  <title>Somala Ajay — AI/ML Engineer · GenAI · Python</title>
+  <meta name="description" content="Somala Ajay — AI/ML Engineer & GenAI Engineer. Production RAG, FastAPI, FAISS, LLMs. 3+ years building applied machine learning systems. Hyderabad."/>
+  <meta name="keywords" content="Somala Ajay, AI ML Engineer, GenAI, RAG, FastAPI, FAISS, LangChain, Python Developer, Hyderabad"/>
   <meta name="author" content="Somala Ajay"/>
   <meta name="robots" content="index, follow"/>
   <link rel="canonical" href="https://ajaysomala.github.io/"/>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23000'/><text x='50' y='68' font-family='Arial Black,sans-serif' font-size='52' font-weight='900' text-anchor='middle' fill='white'>SA</text></svg>"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%2302040c'/><text x='50' y='68' font-family='Arial Black,sans-serif' font-size='52' font-weight='900' text-anchor='middle' fill='%233ee0ff'>SA</text></svg>"/>
   <link rel="apple-touch-icon" href="assets/img/profile.jpg"/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://ajaysomala.github.io/"/>
-  <meta property="og:title" content="Somala Ajay — Python Developer & AI/ML Engineer"/>
-  <meta property="og:description" content="Python Developer & AI/ML Engineer. 20+ AI/ML projects. Open to opportunities."/>
+  <meta property="og:title" content="Somala Ajay — AI/ML Engineer · GenAI · Python"/>
+  <meta property="og:description" content="Production RAG, multi-agent systems, and applied ML. Open to AI/ML Engineer roles."/>
   <meta property="og:image" content="https://ajaysomala.github.io/assets/img/profile.jpg"/>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Somala Ajay","url":"https://ajaysomala.github.io","email":"jaydeveloper010@gmail.com","telephone":"+917675010831","jobTitle":"Python Developer & AI/ML Engineer","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"sameAs":["https://github.com/Ajaysomala","https://www.linkedin.com/in/somala-ajay-8a806b213"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Somala Ajay","url":"https://ajaysomala.github.io","email":"jaydeveloper010@gmail.com","telephone":"+917675010831","jobTitle":"AI/ML Engineer","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"sameAs":["https://github.com/Ajaysomala","https://www.linkedin.com/in/somala-ajay-8a806b213"]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="assets/css/drive.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/neural.css"/>
 </head>
 <body>
   <div id="loader">
+    <div class="loader-kicker">forward pass</div>
     <div class="loader-logo">S<span>.</span>A</div>
     <div class="loader-bar-wrap"><div class="loader-bar" id="loaderBar"></div></div>
-    <div class="loader-text">Booting drive world…</div>
+    <div class="loader-text">Initializing neural graph…</div>
   </div>
 
-  <canvas id="threeCanvas"></canvas>
+  <canvas id="neuralCanvas" aria-hidden="true"></canvas>
   <div id="scroll-progress"></div>
 
-  <!-- Invisible scroll length = chapter reveal -->
-  <div id="scrollSpacer" aria-hidden="true"></div>
+  <aside class="graph-hud" aria-hidden="true">
+    <div><span>Neurons</span><strong id="hudNeurons">0</strong></div>
+    <div><span>Activation</span><strong>ReLU</strong></div>
+    <div><span>Layer</span><strong id="hudLayer">00 · INPUT</strong></div>
+    <div><span>Forward</span><strong id="hudPass">0%</strong></div>
+  </aside>
 
-  <header class="hud-nav">
-    <a class="brand" href="#zone-0">S<span>.</span>Ajay</a>
+  <header class="site-nav">
+    <a class="brand" href="#layer-0">S<span>.</span>Ajay</a>
     <nav>
-      <button type="button" data-zone="0">Home</button>
-      <button type="button" data-zone="1">About</button>
-      <button type="button" data-zone="2">Experience</button>
-      <button type="button" data-zone="3">Skills</button>
-      <button type="button" data-zone="4">Projects</button>
-      <button type="button" data-zone="5">Certs</button>
-      <button type="button" data-zone="6">Contact</button>
+      <a href="#layer-0">Home</a>
+      <a href="#layer-1">About</a>
+      <a href="#layer-2">Experience</a>
+      <a href="#layer-3">Skills</a>
+      <a href="#layer-4">Projects</a>
+      <a href="#layer-5">Proof</a>
+      <a href="#layer-6">Contact</a>
     </nav>
     <a class="resume" href="Somala_Ajay_Resume.pdf" download>Resume</a>
   </header>
 
-  <div id="driveHint">
-    <strong>Drive with your mouse</strong>
-    <span>Hold click / drag to drive · Scroll to reveal chapters</span>
-  </div>
-
-  <div id="speedo"><span id="speedVal">0</span><small>u/s</small></div>
-
-  <!-- ORIGINAL CONTENT — revealed by zone -->
-  <main id="panels">
-
-    <article class="panel is-active" data-zone="0" id="zone-0">
-      <div class="panel-card hero-panel">
-        <div class="hero-badge"><span class="badge-pulse"></span><span id="availBadge">Available for Opportunities</span></div>
-        <h1><span class="name-first">Somala</span> <span class="name-last">Ajay</span></h1>
-        <p class="role" id="roleTyped"></p>
-        <p class="summary">Python Developer &amp; AI/ML Engineer with <strong>3+ years</strong> of experience. Currently at <strong>TCS</strong> designing ML pipelines. Delivered <strong>20+ AI/ML projects</strong> across NLP, Computer Vision, Deep Learning, GenAI &amp; RAG pipelines.</p>
-        <div class="ctas">
+  <main id="layers">
+    <section class="layer-section is-in" data-layer="0" id="layer-0">
+      <div class="layer-inner">
+        <p class="layer-index reveal">Layer 00 · Input</p>
+        <div class="hero-badge reveal"><span class="badge-pulse"></span><span>Available to join immediately</span></div>
+        <h1 class="reveal"><span class="name-first">Somala</span> <span class="name-last">Ajay</span></h1>
+        <p class="role reveal" id="roleTyped"></p>
+        <p class="summary reveal">AI/ML Engineer with <strong>3+ years</strong> building applied GenAI and machine learning systems. Designed a production <strong>RAG architecture</strong> (FAISS + Llama-3.3-70B) with citation-backed QA, and independently shipped <strong>PinGuru</strong> — a full-stack SaaS with billing and third-party APIs.</p>
+        <div class="ctas reveal">
           <a href="mailto:jaydeveloper010@gmail.com" class="btn-primary">Get in Touch</a>
           <a href="Somala_Ajay_Resume.pdf" download class="btn-secondary">Resume</a>
           <a href="https://www.linkedin.com/in/somala-ajay-8a806b213" target="_blank" rel="noopener noreferrer" class="btn-ghost">LinkedIn</a>
           <a href="https://github.com/Ajaysomala" target="_blank" rel="noopener noreferrer" class="btn-ghost">GitHub</a>
         </div>
-        <div class="hero-stats">
-          <div class="stat-item"><span class="stat-val" data-target="20">0</span><span class="stat-unit">+</span><span class="stat-label">AI/ML Projects</span></div>
-          <div class="stat-item"><span class="stat-val" data-target="82">0</span><span class="stat-unit">%+</span><span class="stat-label">Model Accuracy</span></div>
-          <div class="stat-item"><span class="stat-val" data-target="6">0</span><span class="stat-unit">+</span><span class="stat-label">Certifications</span></div>
+        <div class="hero-stats reveal">
+          <div class="stat-item"><span class="stat-val" data-target="20">0</span><span class="stat-unit">+</span><span class="stat-label">ML / DL models</span></div>
+          <div class="stat-item"><span class="stat-val" data-target="87">0</span><span class="stat-unit">%</span><span class="stat-label">Val. accuracy</span></div>
+          <div class="stat-item"><span class="stat-val" data-target="885">0</span><span class="stat-unit"></span><span class="stat-label">RAG vectors</span></div>
           <div class="stat-item"><span class="stat-val" data-target="3">0</span><span class="stat-unit">yr</span><span class="stat-label">Experience</span></div>
         </div>
-        <img class="hero-photo" src="assets/img/profile.jpg" alt="Somala Ajay" width="120" height="120"/>
+        <div class="hero-id reveal">
+          <img class="hero-photo" src="assets/img/profile.jpg" alt="Somala Ajay" width="72" height="72"/>
+          <div>
+            <strong>Hyderabad, India</strong>
+            <span>Python · FastAPI · LangChain · FAISS · Docker · SQL</span>
+          </div>
+        </div>
       </div>
-    </article>
+    </section>
 
-    <article class="panel" data-zone="1" id="zone-1">
-      <div class="panel-card wide">
-        <div class="section-tag">About Me</div>
-        <h2>Who I Am</h2>
+    <section class="layer-section" data-layer="1" id="layer-1">
+      <div class="layer-inner wide">
+        <p class="layer-index reveal">Layer 01 · Identity</p>
+        <h2 class="reveal">Who I am</h2>
         <div class="bento">
-          <div class="bento-item intro">
-            <h3>Somala Ajay</h3>
-            <p class="sub">Python Developer · AI/ML Engineer · Data Scientist</p>
-            <p>Python Developer and AI/ML Engineer with 3+ years of experience building ML pipelines, NLP systems, and Generative AI applications. Currently at TCS as Associate Software Engineer, designing and deploying production ML models using Scikit-learn, Flask REST API, and SQL. Delivered 20+ end-to-end AI/ML projects across NLP, Computer Vision, Deep Learning, and GenAI.</p>
+          <div class="bento-item intro reveal">
+            <h3>Applied AI, not just notebooks</h3>
+            <p class="sub">AI/ML Engineer · GenAI Engineer · Python Developer</p>
+            <p>I design retrieval pipelines, train and ship models, and wrap them in APIs people can actually call. Recent work includes FAISS-indexed RAG over a 270-page NASA handbook, a FastAPI/MongoDB SaaS with Stripe, and a containerized multi-agent operations system.</p>
           </div>
-          <div class="bento-item">
-            <h4>Current Status</h4>
-            <p>Currently at TCS (serving notice). Actively seeking AI/ML Engineer, Python Developer &amp; Data Scientist roles in Hyderabad or remote.</p>
+          <div class="bento-item reveal">
+            <h4>Now</h4>
+            <p>Open to AI/ML Engineer, GenAI Engineer, and Python Developer roles in Hyderabad or remote.</p>
           </div>
-          <div class="bento-item stat"><strong>20+</strong><span>AI/ML Projects</span></div>
-          <div class="bento-item stat"><strong>87%</strong><span>Model Accuracy</span></div>
-          <div class="bento-item stat"><strong>3yr</strong><span>Experience</span></div>
-          <div class="bento-item">
-            <h4>Location</h4>
-            <p>Hyderabad, India · 17.3850° N · IST</p>
-          </div>
-          <div class="bento-item">
-            <h4>Core Stack</h4>
-            <p>Python · TensorFlow · FastAPI · Flask · RAG · FAISS · LangChain · Docker · Scikit-learn · SQL</p>
-          </div>
-          <div class="bento-item">
+          <div class="bento-item stat reveal"><strong>20+</strong><span>NLP / CV / DL deliveries</span></div>
+          <div class="bento-item stat reveal"><strong>82–87%</strong><span>Classification accuracy</span></div>
+          <div class="bento-item reveal">
             <h4>Education</h4>
             <p>B.Tech Electronics &amp; Communication Engineering — Aditya University, Surampalem (2018 – 2022)</p>
           </div>
-          <div class="bento-item">
-            <h4>Currently</h4>
-            <p>Associate Software Engineer @ TCS (serving notice). Building ML pipelines, Flask APIs &amp; RAG systems. Open to exciting AI/ML opportunities.</p>
+          <div class="bento-item reveal">
+            <h4>Core graph</h4>
+            <p>LLMs · RAG · Vector DBs · LangChain · FastAPI · TensorFlow · Scikit-learn · Docker · SQL</p>
           </div>
         </div>
       </div>
-    </article>
+    </section>
 
-    <article class="panel" data-zone="2" id="zone-2">
-      <div class="panel-card wide">
-        <div class="section-tag">Work History</div>
-        <h2>Experience</h2>
+    <section class="layer-section" data-layer="2" id="layer-2">
+      <div class="layer-inner wide">
+        <p class="layer-index reveal">Layer 02 · Training</p>
+        <h2 class="reveal">Experience</h2>
         <div class="jobs">
-          <div class="job">
-            <div class="job-meta"><span>Dec 2025 — Present</span><span class="badge">Current · Notice Period</span></div>
+          <article class="job reveal">
+            <div class="job-meta"><span>Dec 2025 — May 2026</span><span class="badge outline">Full-time</span></div>
             <h3>Associate Software Engineer</h3>
             <p class="co">Tata Consultancy Services (TCS) — Hyderabad</p>
-            <p class="focus">ML Pipelines · Flask REST API · EDA · SQL · Scikit-learn · CTC: 6 LPA</p>
+            <p class="focus">ML pipelines · Flask / FastAPI · EDA · SQL · Scikit-learn · experiment versioning</p>
             <ul>
-              <li>Designed and implemented <strong>end-to-end ML pipelines</strong> for structured client datasets covering data ingestion, preprocessing, and model training.</li>
-              <li>Built classification models using Scikit-learn, achieving <strong>82–87% accuracy</strong> on validation datasets.</li>
-              <li>Deployed ML model via <strong>Flask REST API</strong> for internal inference workflows.</li>
-              <li>Automated data preprocessing pipeline, reducing manual effort by <strong>~25–30%</strong>.</li>
-              <li>Performed EDA, feature engineering using Pandas and NumPy on datasets of 10K–50K records; used SQL for data extraction and transformation.</li>
+              <li>Designed end-to-end ML pipelines for structured client datasets — ingestion, preprocessing, and model training.</li>
+              <li>Built classification models with Scikit-learn, reaching <strong>~82–87% accuracy</strong> on validation sets.</li>
+              <li>Deployed trained models via <strong>Flask REST API</strong> for internal inference workflows.</li>
+              <li>Versioned ML experiments with Git for reproducibility; used Copilot to cut API boilerplate ~25%.</li>
+              <li>EDA and feature engineering (Pandas, NumPy) on 10K–50K records; automated preprocessing (~25–30% less manual work).</li>
             </ul>
-          </div>
-          <div class="job">
+          </article>
+          <article class="job reveal">
             <div class="job-meta"><span>Sep 2024 — Nov 2025</span><span class="badge outline">Full-time</span></div>
             <h3>Associate</h3>
             <p class="co">Tech Mahindra — Hyderabad</p>
-            <p class="focus">Enterprise Data &amp; WFMS · Data Integrity · Data Validation · Doc Audit · Data Cleaning</p>
+            <p class="focus">WFMS · unstructured text pipelines · data validation · NLP-ready corpora</p>
             <ul>
-              <li>Worked on the client project using the <strong>Workflow Management System (WFMS)</strong> to handle and process structured data.</li>
-              <li>Performed doc auditing and data correction to maintain high accuracy and data integrity.</li>
-              <li>Supported data validation and quality checks, reducing discrepancies and improving workflow reliability.</li>
-              <li>Coordinated with team to manage high-volume data operations efficiently, contributing to streamlined process execution.</li>
+              <li>Engineered high-volume unstructured and semi-structured text pipelines in WFMS as inputs for downstream NLP / LLM work.</li>
+              <li>Designed data-validation algorithms that cut label noise and feature discrepancies by <strong>~20%</strong>.</li>
+              <li>Doc audit and correction to keep high-fidelity, high-integrity operational data.</li>
             </ul>
-          </div>
-          <div class="job">
+          </article>
+          <article class="job reveal">
             <div class="job-meta"><span>Aug 2022 — Jun 2024</span><span class="badge outline">Full-time</span></div>
             <h3>AI/ML Data Scientist</h3>
-            <p class="co">BO IT Solutions Private Limited — Hyderabad</p>
-            <p class="focus">End-to-End AI/ML Development · NLP · Computer Vision · Deep Learning · GenAI</p>
+            <p class="co">BO IT Solutions Pvt Ltd — Vijayawada</p>
+            <p class="focus">NLP · Computer Vision · Deep Learning · applied GenAI</p>
             <ul>
-              <li>Delivered <strong>20+ end-to-end AI/ML projects</strong> covering NLP, Computer Vision, and Deep Learning — full pipeline from data collection to model deployment.</li>
-              <li>Performed EDA and feature engineering on datasets of 10K–100K+ records using Pandas, NumPy, and Matplotlib, reducing data preprocessing time by <strong>~30%</strong>.</li>
-              <li>Built and evaluated classification and regression models using Scikit-learn and TensorFlow, achieving <strong>80–90% accuracy</strong> across multiple project deliveries.</li>
-              <li>Implemented <strong>CNN and LSTM-based</strong> deep learning models for image classification and sequence prediction, improving baseline accuracy by ~15% over traditional ML.</li>
-              <li>OJT as Assistant Trainer at Vikas Engineering College — demonstrated 20+ projects to students and faculty.</li>
+              <li>Delivered <strong>20+ end-to-end AI/ML projects</strong> from data collection through deployment.</li>
+              <li>Built a domain chatbot on <strong>GPT-3.5 Turbo</strong> with a context-injection pipeline and TTS output.</li>
+              <li>Shipped semantic search with sentence-transformer embeddings and vector similarity over structured data.</li>
+              <li>CNN image classifiers and LSTM sequence models, ~15% over traditional ML baselines; 80–90% accuracy across deliveries.</li>
             </ul>
-          </div>
+          </article>
         </div>
       </div>
-    </article>
+    </section>
 
-    <article class="panel" data-zone="3" id="zone-3">
-      <div class="panel-card wide">
-        <div class="section-tag">Technical Stack</div>
-        <h2>What I Work With</h2>
+    <section class="layer-section" data-layer="3" id="layer-3">
+      <div class="layer-inner wide">
+        <p class="layer-index reveal">Layer 03 · Weights</p>
+        <h2 class="reveal">Technical stack</h2>
         <div class="skills">
-          <div><h4>Languages</h4><p>Python · SQL · Bash</p></div>
-          <div><h4>AI / ML</h4><p>Scikit-learn · TensorFlow · Keras · CNN · LSTM · NLP</p></div>
-          <div><h4>GenAI &amp; RAG</h4><p>LLMs · RAG · FAISS · LangChain · Prompt Engineering · AI Agents</p></div>
-          <div><h4>Backend</h4><p>FastAPI · Flask · REST APIs · Streamlit</p></div>
-          <div><h4>Data Science</h4><p>Pandas · NumPy · Matplotlib · ETL · Feature Engineering</p></div>
-          <div><h4>Tools &amp; Infra</h4><p>Git · Docker · MySQL · SQLite · Jupyter · VS Code</p></div>
+          <div class="reveal"><h4>Generative AI &amp; Agents</h4><p>LLMs · RAG pipelines · Semantic search · Vector databases · LangChain · LlamaIndex · Prompt engineering · Agentic workflows · ADK &amp; MCP</p></div>
+          <div class="reveal"><h4>Programming &amp; Backend</h4><p>Python · SQL · FastAPI · Flask · REST APIs</p></div>
+          <div class="reveal"><h4>Machine Learning &amp; DL</h4><p>Scikit-learn · TensorFlow · Keras · CNN · LSTM · NLP · Feature engineering · Model evaluation</p></div>
+          <div class="reveal"><h4>Data engineering &amp; DBs</h4><p>Validation · Preprocessing · ETL · Pandas · NumPy · MongoDB · MySQL</p></div>
+          <div class="reveal"><h4>Cloud &amp; tools</h4><p>Docker · Git · VS Code · GitHub Copilot · GCP · AWS · DigitalOcean</p></div>
         </div>
       </div>
-    </article>
+    </section>
 
-    <article class="panel" data-zone="4" id="zone-4">
-      <div class="panel-card wide">
-        <div class="section-tag">Portfolio</div>
-        <h2>Things I've Built</h2>
+    <section class="layer-section" data-layer="4" id="layer-4">
+      <div class="layer-inner wide">
+        <p class="layer-index reveal">Layer 04 · Inference</p>
+        <h2 class="reveal">Systems I've shipped</h2>
         <div class="projects">
-          <div class="proj">
+          <article class="proj featured reveal">
             <span class="num">01</span>
+            <h3>NASA Manual QA — Production RAG</h3>
+            <p class="stack">Python · FastAPI · FAISS · Llama 3.3-70B · Groq · sentence-transformers · PyPDF</p>
+            <p>Citation-backed QA over the 270-page NASA Systems Engineering Handbook. 885 semantic vectors (all-MiniLM-L6-v2), confidence scoring 0–100%, multi-turn memory, section-level citations, NASA acronym expansion. i2e Hireathon 2026.</p>
+            <a href="https://github.com/Ajaysomala/i2e_Hireathon-Complex_Technical_Manual_QA_System" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </article>
+          <article class="proj featured reveal">
+            <span class="num">02</span>
             <h3>PinGuru — Instagram DM Automation SaaS</h3>
             <p class="stack">Python · FastAPI · MongoDB · Instagram Graph API · DigitalOcean · Stripe · JWT</p>
-            <p>Full-stack Instagram automation SaaS (pinguru.me) with real-time DM triggers, multi-tier Stripe billing, FastAPI/MongoDB backend, JWT/OTP security, and automated comment-to-DM workflows.</p>
-            <a href="https://github.com/Ajaysomala/pinguru-landing.git" target="_blank" rel="noopener noreferrer">GitHub</a>
-          </div>
-          <div class="proj">
-            <span class="num">02</span>
-            <h3>NASA Manual QA System</h3>
-            <p class="stack">Python · FastAPI · FAISS · Llama 3.3 · Groq · RAG · sentence-transformers</p>
-            <p>Production RAG pipeline querying the 270-page NASA Systems Engineering Handbook. 885 semantic vectors, confidence scoring (0–100%), multi-turn history, section-level citations, NASA acronym expansion. i2e Hireathon 2026.</p>
-            <a href="https://github.com/Ajaysomala/i2e_Hireathon-Complex_Technical_Manual_QA_System.git" target="_blank" rel="noopener noreferrer">GitHub</a>
-          </div>
-          <div class="proj">
+            <p>Independently architected pinguru.me: real-time comment-to-DM triggers, multi-tier Stripe billing, OTP/JWT auth, FastAPI + MongoDB backend.</p>
+            <a href="https://github.com/Ajaysomala/pinguru-landing" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </article>
+          <article class="proj reveal">
             <span class="num">03</span>
-            <h3>Brain Tumor Detection</h3>
-            <p class="stack">Python · TensorFlow · OpenCV · CNN</p>
-            <p>CNN-based MRI classifier achieving 90%+ accuracy — detects and classifies brain tumors using deep learning and advanced image processing.</p>
-          </div>
-          <div class="proj">
+            <h3>Autonomous Multi-Agent Operations</h3>
+            <p class="stack">Python · FastAPI · Groq · Llama 3.3 · Docker · SQLite · Pydantic</p>
+            <p>Layered agents: reflex rules, a planner that interprets plain language, then Planner / Executor / Reviewer that split work and self-correct. Runs as a containerized FastAPI service with task memory.</p>
+          </article>
+          <article class="proj reveal">
             <span class="num">04</span>
             <h3>Image Caption Generator</h3>
-            <p class="stack">Python · CNN · LSTM · FLICKR Dataset · Deep Learning · NLP</p>
-            <p>End-to-end image captioning system combining CNN feature extraction with LSTM sequence generation for automatic descriptive caption generation.</p>
-          </div>
-          <div class="proj">
-            <span class="num">05</span>
-            <h3>Amazon Recommendation System</h3>
-            <p class="stack">Python · Pandas · Scikit-learn · Collaborative Filtering</p>
-            <p>Product recommendation engine using collaborative filtering and content-based methods on Amazon dataset to surface personalized suggestions.</p>
-          </div>
-          <div class="proj">
-            <span class="num">06+</span>
-            <h3>Full Portfolio — 20+ Projects</h3>
-            <p class="stack">Python · Flask · Docker · TensorFlow · GenAI · NLP · CV</p>
-            <p>Stock Prediction, Face Mask Detection, Sentiment Analysis, Food Nutrition Adviser, Virtual Mouse &amp; more — all on GitHub.</p>
-            <a href="https://github.com/Ajaysomala" target="_blank" rel="noopener noreferrer">View All</a>
-          </div>
+            <p class="stack">Python · CNN · LSTM · Flickr8k · Deep Learning · NLP</p>
+            <p>CNN encoder for visual features + LSTM decoder for sequential captions, trained end-to-end on Flickr8k.</p>
+          </article>
         </div>
       </div>
-    </article>
+    </section>
 
-    <article class="panel" data-zone="5" id="zone-5">
-      <div class="panel-card wide">
-        <div class="section-tag">Credentials</div>
-        <h2>Certifications</h2>
-        <ul class="certs">
-          <li><span>AI Data Scientist</span><span>NASSCOM</span></li>
-          <li><span>Career Essentials in Generative AI</span><span>Microsoft &amp; LinkedIn</span></li>
-          <li><span>Generative AI Introduction</span><span>Microsoft Learning</span></li>
-          <li><span>Develop an AI App with Azure AI Foundry SDK</span><span>Microsoft</span></li>
-          <li><span>Python (Basic)</span><span>HackerRank</span></li>
-          <li><span>Agile Methodology Virtual Experience</span><span>Forage</span></li>
-          <li><span>Learning Microsoft 365 Copilot for Work</span><span>LinkedIn</span></li>
-        </ul>
-        <div class="extra">
+    <section class="layer-section" data-layer="5" id="layer-5">
+      <div class="layer-inner wide">
+        <p class="layer-index reveal">Layer 05 · Validation</p>
+        <h2 class="reveal">Hackathon &amp; certifications</h2>
+        <div class="extra reveal">
           <h3>i2e Hireathon 2026 — National AI Hackathon</h3>
-          <p>i2e Consulting · Bangalore · Complex Technical Manual QA System. Production-grade RAG for the NASA Systems Engineering Handbook — FAISS, LLaMA 3.3-70B via Groq, confidence scoring, multi-turn history, section-level citations.</p>
-          <a href="https://github.com/Ajaysomala/i2e_Hireathon-Complex_Technical_Manual_QA_System.git" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          <p>i2e Consulting · Bangalore · Complex Technical Manual QA. Production-grade RAG on the NASA Systems Engineering Handbook — FAISS, LLaMA 3.3-70B via Groq, confidence scoring, multi-turn history, section-level citations.</p>
+          <a href="https://github.com/Ajaysomala/i2e_Hireathon-Complex_Technical_Manual_QA_System" target="_blank" rel="noopener noreferrer">View on GitHub</a>
         </div>
-        <div class="extra">
+        <ul class="certs">
+          <li class="reveal"><span>Generative AI Introduction</span><span>Microsoft Learning</span></li>
+          <li class="reveal"><span>Career Essentials in Generative AI</span><span>Microsoft &amp; LinkedIn</span></li>
+          <li class="reveal"><span>Develop an AI App with Azure AI Foundry SDK</span><span>Microsoft</span></li>
+          <li class="reveal"><span>Learning Microsoft 365 Copilot for Work</span><span>LinkedIn</span></li>
+        </ul>
+        <div class="extra reveal">
           <h3>B.Tech — Electronics &amp; Communication Engineering</h3>
-          <p>Aditya University, Surampalem, Andhra Pradesh · August 2018 – June 2022</p>
-          <p>Capstone: Quality Analysis of Rice Granules using MATLAB Image Processing</p>
+          <p>Aditya University, Surampalem, Andhra Pradesh · 2018 – 2022</p>
         </div>
       </div>
-    </article>
+    </section>
 
-    <article class="panel" data-zone="6" id="zone-6">
-      <div class="panel-card wide">
-        <div class="section-tag">Get In Touch</div>
-        <h2>Let's Connect</h2>
+    <section class="layer-section" data-layer="6" id="layer-6">
+      <div class="layer-inner wide">
+        <p class="layer-index reveal">Layer 06 · Output</p>
+        <h2 class="reveal">Let's connect</h2>
         <div class="contact-grid">
-          <div>
-            <p class="tagline">Open to new opportunities, collaborations, or just a good tech conversation. Seeking AI/ML Engineer, Python Developer &amp; Data Scientist roles.</p>
+          <div class="reveal">
+            <p class="tagline">Open to AI/ML Engineer, GenAI Engineer, and Python Developer roles — Hyderabad or remote.</p>
             <ul class="clinks">
               <li><a href="mailto:jaydeveloper010@gmail.com"><em>Email</em> jaydeveloper010@gmail.com</a></li>
               <li><a href="tel:+917675010831"><em>Phone</em> +91 76750 10831</a></li>
               <li><a href="https://www.linkedin.com/in/somala-ajay-8a806b213" target="_blank" rel="noopener noreferrer"><em>LinkedIn</em> somala-ajay-8a806b213</a></li>
               <li><a href="https://github.com/Ajaysomala" target="_blank" rel="noopener noreferrer"><em>GitHub</em> Ajaysomala</a></li>
             </ul>
-            <p class="loc">Hyderabad, Telangana 500081</p>
+            <p class="loc">Hyderabad, Telangana</p>
           </div>
-          <form id="contactForm" novalidate>
+          <form id="contactForm" class="reveal" novalidate>
             <div class="row">
-              <label>Your Name<input type="text" name="from_name" required autocomplete="name" placeholder="John Doe"/></label>
-              <label>Your Email<input type="email" name="reply_to" required autocomplete="email" placeholder="john@example.com"/></label>
+              <label>Your Name<input type="text" name="from_name" required autocomplete="name" placeholder="Your name"/></label>
+              <label>Your Email<input type="email" name="reply_to" required autocomplete="email" placeholder="you@company.com"/></label>
             </div>
-            <label>Subject<input type="text" name="subject" placeholder="Job Opportunity / Collaboration..."/></label>
-            <label>Message<textarea name="message" rows="4" required placeholder="Hi Ajay, I came across your portfolio..."></textarea></label>
+            <label>Subject<input type="text" name="subject" placeholder="Role / collaboration"/></label>
+            <label>Message<textarea name="message" rows="4" required placeholder="Hi Ajay — I saw your RAG / FastAPI work…"></textarea></label>
             <button type="submit" class="btn-primary" id="submitBtn">Send Message</button>
             <div class="form-status" id="formStatus"></div>
           </form>
         </div>
       </div>
-    </article>
+    </section>
   </main>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <script src="assets/js/security.js"></script>
-  <script src="assets/js/drive-scene.js"></script>
-  <script src="assets/js/drive-world.js"></script>
-  <script src="assets/js/drive-controls.js"></script>
+  <script src="assets/js/neural-scene.js"></script>
+  <script src="assets/js/neural-graph.js"></script>
+  <script src="assets/js/scroll-layers.js"></script>
   <script src="assets/js/contact.js"></script>
-  <script src="assets/js/drive-ui.js"></script>
 </body>
 </html>
